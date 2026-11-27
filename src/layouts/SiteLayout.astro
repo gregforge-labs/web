@@ -11,7 +11,7 @@ const canonicalUrl = new URL(canonical, site.url).href;
 const schema = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'Organization', '@id': `${site.url}/#organization`, name: site.company, url: `${site.url}/`, logo: `${site.url}/assets/app-icon.png`, email: site.email },
+    { '@type': 'Organization', '@id': `${site.url}/#organization`, name: site.company, url: `${site.url}/`, logo: `${site.url}/assets/app-icon.png`, email: site.email, sameAs: [site.youtube] },
     ...(home ? [{ '@type': 'MobileApplication', '@id': `${site.url}/#app`, name: site.name, description, applicationCategory: 'LifestyleApplication', operatingSystem: ['iOS', 'Android'], url: `${site.url}/`, downloadUrl: [site.stores.ios, site.stores.android], image: `${site.url}/assets/astrodyuti-social-card.png`, publisher: { '@id': `${site.url}/#organization` }, inLanguage: ['en', 'hi', 'te', 'ta', 'kn', 'ml', 'bn', 'mr', 'gu'] }] : []),
   ],
 };

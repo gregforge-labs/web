@@ -3,6 +3,7 @@ export const site = {
   url: 'https://astrodyuti.com',
   company: 'Gregforge Labs LLC',
   email: 'support@gregforgelabs.com',
+  youtube: 'https://www.youtube.com/@AstroDyuti',
   description: 'Your Vedic birth chart, made clear. Explore your kundli, daily timing, compatibility, and Vani, your AI astrology guide—in nine languages.',
   stores: {
     ios: 'https://apps.apple.com/app/astrodyuti/id6772030551',
@@ -40,6 +41,7 @@ export const footerGroups = [
     { label: 'Meet Vani', href: '/#vani' },
     { label: 'Plans', href: '/#plans' },
     { label: 'Get AstroDyuti', href: '/get.html' },
+    { label: 'Watch on YouTube', href: site.youtube },
   ] },
   { title: 'Help', links: [
     { label: 'Frequently asked questions', href: '/faq.html' },
