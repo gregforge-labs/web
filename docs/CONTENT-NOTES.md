@@ -25,6 +25,16 @@ This redesign serves Indian users, the Indian diaspora, and readers who are new 
 
 These comparisons use the current local app and backend checkouts. Confirm their release parity when publishing a future update rather than assuming every checkout change has shipped to the stores.
 
+## Check after app 1.1.0 and the Vani backend update (2026-12-02)
+
+Plan allowances in `src/data/site.ts` still match the app's `src/modules/billing/tiers.ts` and the backend's `billing/usage.py` (questions, daily caps, profiles, saved chats 5/75/200). Nothing on the site is wrong today; the following copy should change once the app's 1.1.0 release is live in both stores (not before: 1.0.0 builds keep the old behaviour):
+
+- **Daily reset.** The backend (live since 2026-12-02) resets the daily Vani limit at the user's local midnight when the app sends its device zone, which 1.1.0 does; 1.0.0 builds still reset at 00:00 UTC. The monthly allowance still resets at the start of the UTC month. Affected: `terms.md` (daily sub-caps "until the next calendar day (UTC)"), `refund.md` (same), `src/data/faq.ts` `plans` ("Daily and monthly allowances reset on the corresponding UTC calendar boundary") and `src/components/home/Plans.astro` ("Vani allowances reset on UTC calendar boundaries").
+- **Vani's language.** Vani now replies in the language of the person's message (by script), not only in the app's language. "Talk with Vani in English or one of eight Indian languages" stays true; a FAQ line could say a user may simply write in their language.
+- **Answer style.** 1.1.0 adds "How Vani answers": simple, detailed or technical answers, and "Vani chooses" or chosen methods. The `vani` FAQ answer could mention it; no current text is wrong.
+- **Screenshot.** `public/assets/screens/astrodyuti-vani.webp` and the other app screenshots show 1.0.0 screens (the Home, Vastu, Muhurta and Vani screens were redesigned in 1.1.0). Replace them from a 1.1.0 build.
+- **Privacy (owner decision).** A read-only, anonymized review of saved Vani chats was done on 2026-12-02 to improve answers. The privacy policy does not say chats may be reviewed for quality; the owner is to decide whether to add a sentence.
+
 ## Primary references
 
 - [Google Play app and in-app purchase refund policy](https://support.google.com/googleplay/answer/15574908)
