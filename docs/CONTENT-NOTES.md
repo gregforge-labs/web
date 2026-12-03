@@ -61,3 +61,5 @@ The calculation descriptions were checked against the mobile app's `src/lib/jyot
 ## Release context
 
 The redesigned site went live on November 17, 2026. Production now publishes a generated `dist/` artifact through GitHub Actions. The domain, app-ads.txt seller record, app/store-linked page URLs, and HTTPS configuration were preserved. See the README for the current deployment configuration and validation commands.
+
+- **2026-12-02:** the five unused 1.0.0 screenshots (`assets/screens/astrodyuti-store-02/03/07/09/12.webp`) were deleted at the owner's request; no page, the app or the store listings referenced them.
