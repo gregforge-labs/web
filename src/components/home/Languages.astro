@@ -3,7 +3,7 @@ import { languages } from '../../data/site';
 ---
 <section id="languages" class="languages-section" aria-labelledby="languages-title">
   <div class="container languages-grid">
-    <div><p class="eyebrow">Familiar words. Personal meaning.</p><h2 id="languages-title">In the language<br /><em>you think in.</em></h2><p class="languages-lede">Read your chart and talk with Vani in English or one of eight Indian languages. Follow your city’s timing, wherever you call home.</p></div>
+    <div><p class="eyebrow">Familiar words. Personal meaning.</p><h2 id="languages-title">In the language<br /><em>you think in.</em></h2><p class="languages-lede">Read your chart and talk with Vani in English or one of eight Indian languages. Write to Vani in your own language, and it replies in that language. Follow your city’s timing, wherever you call home.</p></div>
     <ul class="language-list" aria-label="Supported reading languages">{languages.map((language) => <li><span lang={language.code} class="native-name">{language.native}</span><span class="language-name">{language.name}</span></li>)}</ul>
   </div>
 </section>

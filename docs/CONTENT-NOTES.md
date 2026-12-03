@@ -9,7 +9,7 @@ This redesign serves Indian users, the Indian diaspora, and readers who are new 
 - Birth Snapshot, the daily reading, and the basic panchang are free. Eligible additional content can unlock with rewarded ads. Vastu, Kalachakra, Jaimini, Tajika, and KP are subscription chapters. Both paid plans remove ads.
 - Use `src/data/faq.ts` for answers that appear on both the homepage and help page. Do not create a second homepage copy of an FAQ answer.
 - Prices, availability, and device requirements are determined by the visitor's store. The redesign removes hardcoded rupee prices and the country count, which could become stale or confuse a visitor in another market.
-- The screenshots are genuine existing app assets, presented as examples. Product-tour captions describe the screen actually pictured; the Match screenshot shows the profile-entry flow, not a fabricated compatibility result. Vani question examples are prompts, not fabricated AI replies or testimonials.
+- The screenshots are genuine app captures, presented as examples. Since 2026-12-02 they are 1.1.0 screens of the store demo profiles (Ananya; Rohan in Match) from `AppScreens/_source/screens/`, and the site says so under the product tour. Product-tour captions describe the screen actually pictured. The Match screenshot shows the app's real result for the two demo profiles; the Vani screenshot shows a real reply for the demo profile, labelled as an example in its alt text. The question list in the Vani section is prompts, not fabricated AI replies or testimonials.
 
 ## Factual corrections made in this revision
 
@@ -25,15 +25,24 @@ This redesign serves Indian users, the Indian diaspora, and readers who are new 
 
 These comparisons use the current local app and backend checkouts. Confirm their release parity when publishing a future update rather than assuming every checkout change has shipped to the stores.
 
-## Check after app 1.1.0 and the Vani backend update (2026-12-02)
+## App 1.1.0 update (done 2026-12-02)
 
-Plan allowances in `src/data/site.ts` still match the app's `src/modules/billing/tiers.ts` and the backend's `billing/usage.py` (questions, daily caps, profiles, saved chats 5/75/200). Nothing on the site is wrong today; the following copy should change once the app's 1.1.0 release is live in both stores (not before: 1.0.0 builds keep the old behaviour):
+Published while Android 1.1.0 rolls out and iOS 1.1.0 is in App Review (phased release), so iOS users may stay on 1.0.0 for some days. Anything that depends on the app version says "in the latest version" (or "current versions" in the policies) and describes the earlier behaviour too. Plan allowances in `src/data/site.ts` were rechecked against the app's `src/modules/billing/tiers.ts` and the backend's `billing/usage.py` (questions, daily caps, profiles, saved chats 5/75/200, history 7/90/unlimited) and are unchanged.
 
-- **Daily reset.** The backend (live since 2026-12-02) resets the daily Vani limit at the user's local midnight when the app sends its device zone, which 1.1.0 does; 1.0.0 builds still reset at 00:00 UTC. The monthly allowance still resets at the start of the UTC month. Affected: `terms.md` (daily sub-caps "until the next calendar day (UTC)"), `refund.md` (same), `src/data/faq.ts` `plans` ("Daily and monthly allowances reset on the corresponding UTC calendar boundary") and `src/components/home/Plans.astro` ("Vani allowances reset on UTC calendar boundaries").
-- **Vani's language.** Vani now replies in the language of the person's message (by script), not only in the app's language. "Talk with Vani in English or one of eight Indian languages" stays true; a FAQ line could say a user may simply write in their language.
-- **Answer style.** 1.1.0 adds "How Vani answers": simple, detailed or technical answers, and "Vani chooses" or chosen methods. The `vani` FAQ answer could mention it; no current text is wrong.
-- **Screenshot.** `public/assets/screens/astrodyuti-vani.webp` and the other app screenshots show 1.0.0 screens (the Home, Vastu, Muhurta and Vani screens were redesigned in 1.1.0). Replace them from a 1.1.0 build.
-- **Privacy (owner decision).** A read-only, anonymized review of saved Vani chats was done on 2026-12-02 to improve answers. The privacy policy does not say chats may be reviewed for quality; the owner is to decide whether to add a sentence.
+Done:
+
+- **Daily reset.** The backend resets the daily Vani limit at local midnight when the app sends `client_timezone_name` / `client_utc_offset_minutes` (the app's `src/modules/oracle/api.ts` sends both from 1.1.0); the zone is fixed by the day's first charged question, and without a zone it is 00:00 UTC. The monthly allowance still resets at the start of the UTC month. Updated `terms.md` and `refund.md` (daily sub-cap sentence), `privacy.md` (the usage counter now stores the daily window's time zone and start/end times), the `plans` FAQ answer and the `Plans.astro` note. The three policies' revision date is now 2026-12-02.
+- **Vani's language.** Vani replies in the language of the message, detected by script (backend `chat/reply_language.py`, server-side, so true for 1.0.0 too). Added to the `vani` and `languages` FAQ answers, the Vani section lede and the Languages section.
+- **Answer style.** The `vani` FAQ answer and the Vani section note mention "How Vani answers" (simple, detailed or technical answers, chosen methods, "Vani chooses" by default) as a feature of the latest version.
+- **Chart parity.** "Vani reads the same chart the app shows you" (backend whole-sign parity, `docs/CHAT-BEHAVIOR.md`).
+- **Feature copy.** Product tour: Home (tithi and Moon phase, Right now with Good/Routine/Hold/Quiet hours, A Question for Vani, Your Reading with Your Day/Week/Month, daily Sanskrit verse, Today's Devotions), This Hour ("Is now a good time?"), Find Muhurta (recommended window and day timeline), Vastu ("Your stronger directions at home", Pro and Max). The `panchang` FAQ answer names This Hour and Find Muhurta the same way.
+- **Screenshots.** Replaced at the same paths: `astrodyuti-home.webp` (hero, `en-home`), `astrodyuti-vani.webp` (Vani section, `en-vani`), and the product tour's `astrodyuti-store-04` (kundli), `-01` (Your Reading, `en-reading`), `-08` (Find Muhurta) and `-06` (Match result), redrawn in a phone frame on the original background. The hero and Vani screens are now 640×1302 (the 1.1.0 captures have no status bar), and the `<img>` sizes follow. `public/assets/astrodyuti-social-card.png` (Open Graph image) now shows the 1.1.0 home. `astrodyuti-store-02/03/07/09/12.webp` are unused by the site and still show 1.0.0; they were kept because `/assets/` paths are retained.
+
+Still open:
+
+- **Privacy (owner decision).** A read-only, anonymized review of saved Vani chats was done on 2026-12-02 to improve answers. The privacy policy does not say chats may be reviewed for quality; the owner is to decide whether to add a sentence. Not changed.
+- **After iOS 1.1.0 is fully released**, the "earlier versions reset at midnight UTC" clauses can stay (old installs exist) but may be shortened.
+- **Translated content.** The site is English only; there is no translated copy to update.
 
 ## Primary references
 

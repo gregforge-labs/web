@@ -17,7 +17,7 @@ const cards = [
       <a class:list={['button', { secondary: plan.id !== 'pro' }]} href="/get.html">{plan.button}<Icon size={15} /></a>
       <p class="purchase-label">{plan.id === 'free' ? 'No subscription required' : 'Monthly subscription · local price in app'}</p>
     </article>)}</div>
-    <div class="plans-notes"><p>Local prices are shown before purchase in the app. Paid plans renew monthly until cancelled through your store. Vani allowances reset on UTC calendar boundaries.</p><p>Active subscribers can also buy one-time Vani credit packs. <a href="/refund.html">Subscription & refund details<Icon size={13} /></a></p></div>
+    <div class="plans-notes"><p>Local prices are shown before purchase in the app. Paid plans renew monthly until cancelled through your store. Monthly Vani allowances reset at the start of each UTC calendar month. In the latest version of the app, the daily limit resets at midnight in your phone’s time zone; earlier versions reset it at midnight UTC.</p><p>Active subscribers can also buy one-time Vani credit packs. <a href="/refund.html">Subscription & refund details<Icon size={13} /></a></p></div>
   </div>
 </section>
 <style>

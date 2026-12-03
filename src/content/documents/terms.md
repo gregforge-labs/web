@@ -1,7 +1,7 @@
 ---
 title: "Terms of Service"
 description: "Terms of Service for the AstroDyuti Vedic astrology mobile application and related services by Gregforge Labs LLC."
-updated: "2026-11-17"
+updated: "2026-12-02"
 category: "Policies & notices"
 ---
 
@@ -78,7 +78,7 @@ category: "Policies & notices"
 
 <h3>10.2 Subscription tiers and Vani message metering</h3>
 <p>The App offers two subscription tiers (<strong>Pro</strong> and <strong>Max</strong>). Both tiers unlock the same set of premium features and remove the optional rewarded ads that free users may see; they differ primarily in the number of Vani chat turns ("<strong>Vani turns</strong>") included per calendar month and in the applicable daily sub-cap. A Vani turn is one user message and the assistant's reply, regardless of length. Turn counts reset on the first day of each calendar month (UTC). Counts at any time are visible in the App. Subscribing to a higher tier mid-month grants the higher tier's allotment going forward; unused turns from prior months do not carry over. Reaching your monthly Vani limit does not entitle you to a refund — non-Vani premium features remain available for the rest of the period, and your allotment refreshes at the next month's start.</p>
-<p>Daily sub-caps apply within each tier to protect Service quality and cost. Hitting a daily sub-cap pauses Vani chat until the next calendar day (UTC) without consuming additional monthly quota; non-Vani premium features remain available.</p>
+<p>Daily sub-caps apply within each tier to protect Service quality and cost. Hitting a daily sub-cap pauses Vani chat until the daily limit resets, without consuming additional monthly quota. In current versions of the App, the daily limit resets at midnight in the time zone your device reports with that day's first Vani question; in earlier versions, or if no time zone is reported, it resets at midnight UTC. Non-Vani premium features remain available.</p>
 
 <h3>10.3 Free tier and free taste</h3>
 <p>A free tier is available without a subscription. The free tier includes a limited lifetime allotment of Vani chat turns and other introductory access described in the App. Free-tier limits are lifetime, not monthly, and are not refreshed by app reinstall, account recreation, or device change. Some content outside Vani chat is available to free users by watching an optional rewarded advertisement, and opens directly for subscribers. Bypassing the lifetime free allotment by creating duplicate accounts is a violation of Section 5 of these Terms.</p>
