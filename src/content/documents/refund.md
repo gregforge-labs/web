@@ -1,7 +1,7 @@
 ---
 title: "Refund & Subscription Terms"
 description: "AstroDyuti subscription, cancellation, refund, Vani credit, and app-store billing terms for Pro and Max plans."
-updated: "2026-12-02"
+updated: "2026-12-07"
 category: "Policies & notices"
 ---
 
@@ -14,9 +14,9 @@ category: "Policies & notices"
 
 <h2 id="2-subscription-basics">2. Subscription Basics</h2>
 <ul>
-  <li><strong>Auto-renewal.</strong> Subscriptions automatically renew at the end of each billing period (monthly, yearly, or as otherwise stated at the point of purchase) unless you cancel before the renewal date.</li>
+  <li><strong>Auto-renewal.</strong> Subscriptions are currently offered monthly and automatically renew at the end of each billing period, or as otherwise stated at the point of purchase, unless you cancel before the renewal date. If a longer billing period is offered in the future, the same rules apply.</li>
   <li><strong>Price changes.</strong> We may change subscription prices. Where required by law or store policy, you will be notified in advance and given the option to cancel before the new price takes effect.</li>
-  <li><strong>Trials.</strong> Where a free trial is offered, the subscription begins automatically at the end of the trial unless you cancel beforehand. You can use a trial only once per account.</li>
+  <li><strong>Trials.</strong> The App does not currently offer free trials. If a free trial is offered, the subscription begins automatically at the end of the trial unless you cancel beforehand, and a trial can be used only once per account.</li>
   <li><strong>Downgrades and upgrades.</strong> Changing tiers takes effect either immediately, with proration where supported, or at the next renewal depending on the platform and product rules.</li>
   <li><strong>Provider-dependent features.</strong> Some paid benefits may depend on third-party AI, cloud, app-store, or data providers. If a provider changes, becomes unavailable, or changes terms, we may replace, modify, limit, or discontinue affected features.</li>
 </ul>
@@ -47,7 +47,7 @@ category: "Policies & notices"
 <h2 id="5a-vani-message-metering">5a. Vani Message Metering</h2>
 <p>A "Vani turn" is one user message and the assistant's reply, regardless of length. Vani turns consumed are counted per calendar month against your tier's monthly allotment, and reset on the first day of each calendar month (UTC). Turn counts at any time are visible in the App. Daily sub-caps apply within each tier to protect Service quality and cost; hitting a daily sub-cap pauses Vani chat until the daily limit resets, without consuming additional monthly quota. In current versions of the App, the daily limit resets at midnight in the time zone your device reports with that day's first Vani question; in earlier versions, or if no time zone is reported, it resets at midnight UTC. Vani chat is the only feature metered against a monthly allotment. Chart profiles have their own per-tier limits shown in the App. Compatibility readings and muhūrta searches are not subscription-metered: for free users each new reading or search may require watching one optional rewarded ad, and subscribers skip those ads. Some other content, such as certain Kundli chapters and the day's Panchang details, is similarly gated by an optional rewarded ad for free users and opens directly for subscribers. Reaching your monthly Vani limit does not entitle you to a refund — non-Vani premium features remain available for the rest of the period, and your Vani allotment refreshes at the next month's start.</p>
 
-<p>The free tier includes a limited <em>lifetime</em> allotment of Vani turns (not monthly), which does not refresh on app reinstall, account recreation, device change, or subscription upgrade-and-cancel cycling. Bypassing the lifetime free allotment by creating duplicate accounts violates the <a href="/terms.html">Terms of Service</a>.</p>
+<p>The free tier includes a limited <em>lifetime</em> allotment of Vani turns (not monthly), which does not refresh on app reinstall, device change, or subscription upgrade-and-cancel cycling, and may not be refreshed by deleting and recreating an account. Bypassing the lifetime free allotment by creating duplicate accounts violates the <a href="/terms.html">Terms of Service</a>.</p>
 
 <h2 id="5b-subscription-management">5b. Subscription Management</h2>
 <p>We use a third-party subscription-management provider to validate receipts, restore purchases across devices linked to the same store account, and maintain entitlement state. That provider acts as a data processor under the app store's rules; the underlying billing relationship remains between you and the app store. The current set of subscription sub-processors is available on request — see Section 4 of the <a href="/privacy.html">Privacy Policy</a> for the request procedure.</p>

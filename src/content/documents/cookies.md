@@ -1,7 +1,7 @@
 ---
 title: "Cookies & Web Tracking"
 description: "Information about cookies and web tracking on the AstroDyuti and Gregforge Labs website."
-updated: "2026-11-17"
+updated: "2026-12-07"
 category: "Policies & notices"
 ---
 
@@ -17,7 +17,7 @@ category: "Policies & notices"
 <p>The website serves its Newsreader and Inter fonts from the same host as these pages. Loading a page does not make a separate Google Fonts request. We do not embed YouTube, Vimeo, social-media widgets, or third-party comment systems on these pages.</p>
 
 <h2 id="4-do-not-track-global-privacy-control">4. Do Not Track / Global Privacy Control</h2>
-<p>Because we do not run analytics, advertising, or personalization on this site, there is nothing here to honor or ignore a DNT or GPC signal against. For in-app data, where applicable, we honor the Universal Opt-Out Mechanism signals (including Global Privacy Control) as required by California, Colorado, and Connecticut law.</p>
+<p>Because we do not run analytics, advertising, or personalization on this site, there is nothing here to honor or ignore a DNT or GPC signal against. A mobile app cannot receive browser privacy signals such as GPC. The App does not sell personal information or share it for cross-context behavioral advertising; see the <a href="/privacy.html">Privacy Policy</a> for in-app choices.</p>
 
 <h2 id="5-changes">5. Changes</h2>
 <p>If we ever add analytics or a content-management tool that uses cookies, we will update this page first and add a banner before any non-essential cookie is set.</p>

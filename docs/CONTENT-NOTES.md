@@ -40,9 +40,23 @@ Done:
 
 Still open:
 
-- **Privacy (owner decision).** A read-only, anonymized review of saved Vani chats was done on 2026-12-02 to improve answers. The privacy policy does not say chats may be reviewed for quality; the owner is to decide whether to add a sentence. Not changed.
+- ~~**Privacy (owner decision).** A read-only, anonymized review of saved Vani chats was done on 2026-12-02 to improve answers. The privacy policy does not say chats may be reviewed for quality; the owner is to decide whether to add a sentence.~~ **Resolved 2026-12-07:** the privacy policy now says authorised staff review reported replies and may review samples of saved conversations (legitimate interests; users can object by writing to support). See the compliance pass below.
 - **After iOS 1.1.0 is fully released**, the "earlier versions reset at midnight UTC" clauses can stay (old installs exist) but may be shortened.
 - **Translated content.** The site is English only; there is no translated copy to update.
+
+## Compliance pass (2026-12-07)
+
+Closes gaps found in a privacy and consumer-law audit. Facts come from the app and backend code and from owner decisions of 2026-12-07. Revision date of every changed document: 2026-12-07.
+
+- **Privacy, what Vani receives.** Section 2 lists exactly what each Vani request sends to the backend and Anthropic: the message, up to the last 20 messages of that conversation, the selected chart profile (name, birth date/time/place with coordinates, gender, occupation if given, current place) and the day's readings. Section 4 names Anthropic as the AI service provider: commercial API terms, no model training by default, limited retention for trust and safety (no day count stated, as it can change).
+- **Privacy, new disclosures.** Vani reports (what is stored), quality review by authorised staff of reports and samples of saved conversations (legitimate interests, objection by email), the in-app Vani consent and its record (version and time), declining and withdrawing it from the next app version (Settings → "Vani & AI data"; withdrawal stops new requests, does not delete chats), voice dictation (device speech service; only text reaches us), profiles added for other people and the duty to be entitled to add them, Firebase App Check (App Attest / Play Integrity) in the provider list, and Cloud Firestore as the account store.
+- **Privacy, corrections.** Removed the "cloud profile sync is enabled" wording (there is no toggle; saved profiles are always stored in Firestore). Sentry: crash reports carry the pseudonymous Firebase UID; email, username and IP are removed (not "identifiers scrubbed"). Removed the opt-out-of-sharing wording: the app does not sell or share for cross-context behavioural advertising. Ads: UK (and wherever required) consent through Google's consent tool before ads load, changeable in Settings → Privacy options, from the next app version.
+- **Privacy, UK GDPR.** New section 3a with a purpose → data → lawful basis table; a sentence that withdrawing consent does not affect earlier processing; transfers name standard contractual clauses (with the UK IDTA Addendum) or the UK Extension to the EU–US Data Privacy Framework.
+- **Privacy, retention.** New rule (owner): chats, profiles and account data are kept until the user deletes them or the account; accounts with no sign-in for 3 years are deleted automatically with all data. Short-lived records: chat turn records 10 minutes (`repositories/turns.py`, `TURN_RETENTION_SECONDS`), deletion guard 2 hours (`DELETION_GUARD_SECONDS`), logs up to 30 days (unchanged). The automatic 3-year deletion is a stated policy; confirm a job implements it.
+- **Privacy, India.** Section 12 names the "Grievance Officer, Gregforge Labs LLC" with the support email and the ZenBusiness postal address, a 90-day response time, and complaint to the Data Protection Board of India (the "once it begins accepting complaints" wording is gone). A copy of the notice in Hindi, Bengali, Tamil, Telugu, Kannada, Marathi, Gujarati or Malayalam is available on request.
+- **Cookies.** Removed the claim that the app honours Global Privacy Control: an app cannot receive the signal.
+- **Refunds and Terms.** Plans are monthly only, with no trials: refund.md now says so and keeps the yearly/trial rules conditional. The lifetime free allotment "may not be refreshed" by deleting and recreating an account (account deletion erases usage records, so "is not refreshed" could not be enforced). The "longer saved-chat history" perk and `site.ts` `historyDays` are unchanged (owner decision). Terms §7 points to the in-app permission and to the privacy policy's list.
+- **Deletion page.** Email requests for phone-only accounts may be verified by confirmation from the app or a code sent to the account's phone number; the 3-year inactivity deletion is mentioned. No page said deletion revokes tokens.
 
 ## Primary references
 
