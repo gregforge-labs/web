@@ -1,109 +1,77 @@
 # AstroDyuti website
 
-The public marketing, help, and policy website for AstroDyuti, by Gregforge Labs LLC. Built with Astro and TypeScript; deployed as static HTML on GitHub Pages at **https://astrodyuti.com**.
+The public marketing, help and policy site for the AstroDyuti app, by Gregforge Labs LLC. Astro + TypeScript, built to static HTML and served by GitHub Pages at **https://astrodyuti.com**. No secrets or environment variables are needed.
 
-## Local development
+## Setup
 
-Use Node.js 24 (`.node-version`) and npm. No website secrets or runtime environment variables are required.
+Node 24 (`.node-version`; `package.json` requires >=22.23.4) and npm.
 
 ```sh
 npm ci
-npm run dev
+npm run dev        # http://127.0.0.1:4321
 ```
 
-The development URL is `http://127.0.0.1:4321`. To inspect exactly what will be published:
+If the system Node is older, run any command through an isolated Node 24 without changing the system install:
 
 ```sh
-npm run build
-npm run preview
+npm exec --yes --package=node@24 -- npm run build
 ```
 
-Astro may background its preview server in agent environments. `npm run preview -- stop` stops the managed preview; use `--ignore-lock` for an independent foreground instance.
+## Commands
 
-If the system still has Node 20, run a command with an isolated Node 24 runtime without changing the system installation:
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Development server on port 4321 |
+| `npm run check` | `astro check` (types and templates) |
+| `npm run build` | Builds the site into `dist/` |
+| `npm run preview` | Serves `dist/` as it will be published (`npm run preview -- stop` stops a backgrounded preview) |
+| `npm run test:site` | `scripts/check-site.mjs`: pages, local links, anchors, metadata, sitemap, CNAME, `.nojekyll`, `app-ads.txt` in `dist/` |
+| `npm run verify` | `check` + `build` + `test:site` (what CI runs first) |
+| `npm run test:browser` | Playwright: interactions, layout, store redirects, axe accessibility. Serves `dist/` on port 4322, so build first. Uses local Google Chrome; elsewhere run `npx playwright install --with-deps chromium` and `CI=1 npm run test:browser` |
+| `node scripts/prepare-assets.mjs` | Regenerates `brand-icon.webp` and `touch-icon.png` from `public/assets/app-icon.png` and copies the font licences. Outputs are tracked; normal builds do not need it |
 
-```sh
-npm exec --yes --package=node@24 -- npm run dev
-```
-
-## Source layout
+## Layout
 
 | Path | Purpose |
 | --- | --- |
-| `src/pages/` | Routes, including the homepage, help, download handoff, and sitemap |
-| `src/layouts/` | Shared page head, navigation, footer, and document layout |
-| `src/components/home/` | Homepage sections and the accessible product walkthrough |
-| `src/components/` | Reusable header, footer, store links, icons, and FAQ disclosures |
-| `src/content/documents/` | Policy and notice content with title, description, and revision date |
-| `src/data/site.ts` | Product allowances, supported languages, store links, and footer navigation |
-| `src/data/faq.ts` | Shared FAQ answers used by both the homepage and help page |
-| `src/styles/` | Design tokens, self-hosted font declarations, and shared styles |
-| `public/` | Files copied unchanged to the published root |
-| `tests/` | Browser, keyboard, mobile layout, download, and accessibility checks |
-| `scripts/check-site.mjs` | Validation of the generated site's routes, assets, anchors, and metadata |
-| `docs/CONTENT-NOTES.md` | Product sources, factual corrections, and editorial maintenance notes |
+| `src/pages/` | Routes: home, FAQ, support, delete-account, `get` (store handoff), 404, `sitemap.xml`, and `[document].astro` for the policy pages |
+| `src/layouts/` | `SiteLayout` (head, header, footer, structured data) and `DocumentLayout` (policy pages, table of contents from headings) |
+| `src/components/`, `src/components/home/` | Shared pieces (header, footer, store links, icons, FAQ) and homepage sections |
+| `src/content/documents/` | Policies and notices in Markdown with `title`, `description`, `updated`. Section IDs are kept in the Markdown so legal anchors stay stable |
+| `src/data/site.ts` | Shared facts: plan allowances, languages, store links (App Store `6772030551`, Play `com.jyotishvani.app`), footer navigation |
+| `src/data/faq.ts` | FAQ answers shared by the homepage and the FAQ page |
+| `src/styles/` | Tokens, self-hosted fonts (Inter, Newsreader), global styles |
+| `public/` | Copied unchanged to the site root (`CNAME`, `.nojekyll`, `app-ads.txt`, `robots.txt`, `assets/`) |
+| `tests/`, `scripts/check-site.mjs` | Browser tests and the static output check |
+| `docs/CONTENT-NOTES.md` | Where product facts come from, open content items, fact checks |
 
-Policy documents retain HTML section IDs within Markdown so existing legal anchors remain stable. Their table of contents is derived from their headings at build time.
+`build.format: 'file'` keeps the public `.html` URLs. `dist/` is generated and ignored; edit the source.
 
-The generated `dist/` directory is ignored. Edit the source, not the generated output. Generated public URLs retain the existing `.html` paths through `build.format: 'file'`.
+## Deploying
 
-## Checks
+`.github/workflows/deploy.yml` runs on pull requests to `main`, pushes to `main` and manual dispatch: `npm ci`, `npm run verify`, the browser tests, then uploads `dist/` as the Pages artifact. Only pushes to `main` (and manual runs on `main`) deploy. Pages is set to **Source: GitHub Actions**: it publishes the workflow artifact, not the branch, so keep that setting.
 
-```sh
-npm run verify        # Type checks, production build, and static site validation
-npm run test:browser  # Browser interactions, reflow, redirects, and axe accessibility checks
-npm audit
-```
+Before pushing: `npm run verify` (and `npm run test:browser` when layout or scripts change). After pushing: confirm the run is green (`gh run list -R gregforge-labs/web --limit 3`) and spot-check the changed page on https://astrodyuti.com. To roll back, revert the commit and push, or re-run an earlier successful deploy run.
 
-Local browser tests use an installed Google Chrome. On CI they use Playwright Chromium. To run them on another machine, install Chrome locally or use the same setup as CI:
+When a page's substance changes, update its `updated` date (policy Markdown) or its date in `src/pages/sitemap.xml.ts` (home, FAQ, support, delete-account). `get.html` and `404.html` are `noindex` and not in the sitemap.
 
-```sh
-npx playwright install --with-deps chromium
-CI=1 npm run test:browser
-```
+### Public paths to keep
 
-The browser suite serves `dist/` on port 4322; build before running it. Tests intercept store destinations instead of contacting the stores. The QR code continues to point to `/get.html`, which sends iPhone/iPad and Android visitors to the correct store. `/get.html?choose=1` always shows both store choices; both also work without JavaScript.
+The app, the stores and AdMob may link to these:
 
-To regenerate the small navigation and touch icons from the original app icon, plus copy font licenses:
-
-```sh
-node scripts/prepare-assets.mjs
-```
-
-The generated small assets are tracked, so ordinary builds do not need to regenerate them.
-
-## GitHub Pages deployment
-
-`.github/workflows/deploy.yml` validates pull requests to `main`. A push to `main` builds and deploys the `dist/` artifact. The workflow uses Node 24, the npm lockfile, static route checks, and browser tests before deployment.
-
-**Production configuration:** Pages uses **GitHub Actions**, with the custom domain `astrodyuti.com` and HTTPS enforced. The migration from legacy `main`-branch root publishing was completed on November 17, 2026. Keep **Settings → Pages → Build and deployment → Source** set to **GitHub Actions**. Do not publish the source repository root as the website; the deployable output is `dist/`.
-
-The following public paths are retained because the app, app stores, or advertising platform may reference them:
-
-- `/`, `/get.html`, `/faq.html`, `/support.html`, `/delete-account.html`
-- `/privacy.html`, `/terms.html`, `/refund.html`, `/disclaimer.html`, `/eula.html`
-- `/licenses.html`, `/accessibility.html`, `/cookies.html`
-- `/app-ads.txt`, `/robots.txt`, `/sitemap.xml`, and the existing `/assets/` paths
-
-`public/CNAME` pins the production domain. `public/.nojekyll` is retained. The sitemap is generated from the document metadata; update content revision dates when changing the substance of a page. The download handoff and 404 page are intentionally excluded from indexing.
-
-For a rollback to the pre-redesign site, restore the preceding commit's static root layout and switch Pages publishing back to `main` from `/`. After the Actions migration has successful deployments, a known-good Actions artifact can also be redeployed. The original source layout remains in Git history.
+- `/`, `/get.html` (target of the QR code; `?choose=1` shows both stores), `/faq.html`, `/support.html`, `/delete-account.html`
+- `/privacy.html`, `/terms.html`, `/refund.html`, `/disclaimer.html`, `/eula.html`, `/licenses.html`, `/accessibility.html`, `/cookies.html`
+- `/app-ads.txt`, `/robots.txt`, `/sitemap.xml`, `/CNAME`, `/.nojekyll`, and existing `/assets/` paths
 
 ## Domain and DNS
 
-Keep the apex domain's GitHub Pages A records:
+- `public/CNAME` pins `astrodyuti.com`; HTTPS is enforced in the Pages settings.
+- Apex A records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
+- `www` is a CNAME to `gregforge-labs.github.io` and redirects to the apex. Keep the organisation's domain-verification TXT record.
+- Legacy domains, including `gregforgelabs.com`, redirect permanently (path-preserving) to `https://astrodyuti.com`.
 
-```text
-185.199.108.153
-185.199.109.153
-185.199.110.153
-185.199.111.153
-```
+## Content rules
 
-`www` should remain a CNAME to `gregforge-labs.github.io`, redirecting to the canonical apex. Keep the organization-level domain-verification TXT record. Legacy domains, including `gregforgelabs.com`, should use permanent, path-preserving redirects to `https://astrodyuti.com`.
-
-## Content and privacy
-
-Keep product facts aligned with the mobile app and backend. Local prices are shown in the app's store checkout; the website does not hardcode regional prices or a country-availability count. Add ratings, testimonials, and numerical marketing claims only with a verifiable source.
-
-The website uses no analytics, ad scripts, tracking cookies, or external font CDN. Newsreader and Inter are self-hosted, with license notices in `public/assets/fonts/`. Changes that introduce third-party tracking must also update the website's cookie and privacy disclosures.
+- Keep product facts in line with the app and backend; see `docs/CONTENT-NOTES.md` for sources.
+- No hardcoded prices or country counts (the stores show them). Ratings, testimonials and numbers only with a verifiable source.
+- The site has no analytics, ad scripts, tracking cookies or font CDN. Anything that adds tracking must also update the cookie and privacy policies.
