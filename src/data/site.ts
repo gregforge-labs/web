@@ -19,6 +19,7 @@ export const site = {
 // and the backend's src/jyotish_agent/billing/usage.py. Store checkout is authoritative for local prices.
 export const plans = {
   free: { name: 'Free', questions: 3, daily: 3, profiles: 1, savedChats: 5, historyDays: 7 },
+  basic: { name: 'Basic', questions: 3, daily: 3, profiles: 1, savedChats: 5, historyDays: 7 },
   pro: { name: 'Pro', questions: 45, daily: 5, profiles: 5, savedChats: 75, historyDays: 90 },
   max: { name: 'Max', questions: 120, daily: 10, profiles: 10, savedChats: 200, historyDays: null },
 } as const;

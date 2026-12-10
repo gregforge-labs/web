@@ -1,7 +1,7 @@
 ---
 import DocumentLayout from '../layouts/DocumentLayout.astro';
 import { site } from '../data/site';
-const deletionLink = `mailto:${site.email}?subject=${encodeURIComponent('AstroDyuti Account Deletion Request')}&body=${encodeURIComponent('Please delete my AstroDyuti account and associated data.\n\nThe phone number (with country code) or email address you sign in with:\n')}`;
+const deletionLink = `mailto:${site.email}?subject=${encodeURIComponent('AstroDyuti account deletion request')}&body=${encodeURIComponent('Please delete my AstroDyuti account and associated data.\n\nThe phone number (with country code) or email address you sign in with:\n')}`;
 const toc = [
   { id: 'how-to-request-deletion', title: 'Request deletion' },
   { id: 'what-is-deleted', title: 'What we delete' },
@@ -14,10 +14,10 @@ const toc = [
   <p>You can permanently delete your AstroDyuti account and the data we control for it. The quickest way is in the app. If you can’t use the app, email us.</p>
   <h2 id="how-to-request-deletion">Request deletion</h2>
   <ol class="deletion-steps"><li>Open AstroDyuti and go to <strong>Settings</strong>.</li><li>Choose <strong>Delete account</strong>.</li><li>Confirm it’s you: sign in again with Google or Apple, or enter the code we text to your phone. If phone sign-in has ended in your country, the app deletes the account without a code. You can delete an account that uses Apple in the app only on an iPhone or iPad.</li><li>Confirm the deletion. Keep the app open until it says your account is deleted.</li></ol>
-  <div class="callout"><p><strong>Can’t use the app?</strong> Email us with the subject <strong>AstroDyuti Account Deletion Request</strong> and the phone number (with country code) or email address you sign in with. If you hid your email with Sign in with Apple, delete the account in the app on your iPhone, or tell us roughly when you signed up and which device you use. We may ask for more information to check that the account is yours, for example a confirmation from the app or, where phone sign-in still works, a code we send to the account’s phone number for this purpose. Never send us the code the app texts you when you sign in.</p><div class="actions"><a class="button" href={deletionLink}>Email deletion support</a></div></div>
+  <div class="callout"><p><strong>Can’t use the app?</strong> Email us with the subject <strong>AstroDyuti account deletion request</strong> and the phone number (with country code) or email address you sign in with. If you hid your email with Sign in with Apple, delete the account in the app on your iPhone, or tell us roughly when you signed up and which device you use. We may ask for more information to check that the account is yours, for example a confirmation from the app or, where phone sign-in still works, a code we send to the account’s phone number for this purpose. Never send us the code the app texts you when you sign in.</p><div class="actions"><a class="button" href={deletionLink}>Email deletion support</a></div></div>
   <h2 id="what-is-deleted">What we delete</h2>
   <p>When your request is verified and complete, we delete the account data we control, including:</p>
-  <ul><li>Your sign-in account (Firebase Authentication).</li><li>Saved profiles and birth details in our account store.</li><li>Saved Vani conversations, usage records, and unused Vani credits.</li><li>Backend entitlement, credit-grant, and content-report records associated with the account.</li></ul>
+  <ul><li>Your sign-in account (Firebase Authentication).</li><li>Saved profiles and birth details in our account store.</li><li>Saved Vani chats, usage records, and unused Vani credits.</li><li>Backend entitlement, credit-grant, and content-report records associated with the account.</li></ul>
   <p>Deleting in the app also clears the account’s data on that device. Store purchase records, and records held by independent service providers, may be kept under their own retention rules. If you need help with a privacy request to one of those providers, contact us; see the <a href="/privacy.html">Privacy Policy</a>.</p>
   <h2 id="your-subscription">Cancel your subscription separately</h2>
   <p><strong>Deleting your account doesn’t cancel your subscription.</strong> Cancel it in the App Store or Google Play to stop future renewals:</p>
