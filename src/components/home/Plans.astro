@@ -2,14 +2,14 @@
 import { plans } from '../../data/site';
 import Icon from '../Icon.astro';
 const cards = [
-  { ...plans.free, id: 'free', label: 'Start exploring', tagline: 'Get to know your chart.', allowance: `${plans.free.questions} Vani questions`, period: 'Lifetime introductory allowance', features: ['Daily reading, Birth Snapshot & panchang', 'Rewarded-ad access to eligible chapters', 'Some advanced chapters require Pro or Max', `${plans.free.profiles} chart profile`], button: 'Start for free' },
+  { ...plans.free, id: 'free', label: 'Start exploring', tagline: 'Get to know your chart.', allowance: `${plans.free.questions} Vani questions`, period: 'Lifetime introductory allowance', features: ['Daily reading, Birth Snapshot & panchang', 'Rewarded-ad access to eligible chapters', 'Some advanced chapters require a paid plan', `${plans.free.profiles} chart profile`], button: 'Start for free' },
   { ...plans.pro, id: 'pro', label: 'More room to explore', tagline: 'Make it part of your day.', allowance: `${plans.pro.questions} Vani questions`, period: `Per calendar month · up to ${plans.pro.daily} a day`, features: ['Every chapter open, including advanced methods', 'An ad-free experience', `${plans.pro.profiles} chart profiles`, `${plans.pro.savedChats} saved chats · ${plans.pro.historyDays}-day history`], button: 'Explore Pro' },
   { ...plans.max, id: 'max', label: 'For a closer look', tagline: 'Go deeper. Bring family.', allowance: `${plans.max.questions} Vani questions`, period: `Per calendar month · up to ${plans.max.daily} a day`, features: ['Every chapter open, including advanced methods', 'An ad-free experience', `${plans.max.profiles} chart profiles`, `${plans.max.savedChats} saved chats · unlimited history`], button: 'Explore Max' },
 ];
 ---
 <section id="plans" class="section plans-section" aria-labelledby="plans-title">
   <div class="container">
-    <div class="section-heading centered"><p class="eyebrow">Begin with curiosity</p><h2 id="plans-title">Free to start.<br />More when you want it.</h2><p>Explore at your own pace. Pro and Max open every chapter, remove ads, and give you more room to talk with Vani.</p></div>
+    <div class="section-heading centered"><p class="eyebrow">Begin with curiosity</p><h2 id="plans-title">Free to start.<br />More when you want it.</h2><p>Explore at your own pace. Every paid plan opens every chapter and removes ads. Pro and Max also give you more room to talk with Vani.</p></div>
     <div class="plans-grid">{cards.map((plan) => <article class:list={['plan-card', { featured: plan.id === 'pro' }]} aria-labelledby={`plan-${plan.id}`}>
       <p class="plan-label">{plan.label}</p><h3 id={`plan-${plan.id}`}>{plan.name}</h3><p class="plan-tagline">{plan.tagline}</p>
       <div class="plan-allowance"><strong>{plan.allowance}</strong><span>{plan.period}</span></div>
@@ -17,7 +17,7 @@ const cards = [
       <a class:list={['button', { secondary: plan.id !== 'pro' }]} href="/get.html">{plan.button}<Icon size={15} /></a>
       <p class="purchase-label">{plan.id === 'free' ? 'No subscription required' : 'Monthly subscription · local price in app'}</p>
     </article>)}</div>
-    <div class="plans-notes"><p>Local prices are shown before purchase in the app. Paid plans renew monthly until cancelled through your store. Monthly Vani allowances reset at the start of each UTC calendar month. In the latest version of the app, the daily limit resets at midnight in your phone’s time zone; earlier versions reset it at midnight UTC.</p><p>Active subscribers can also buy one-time Vani credit packs. <a href="/refund.html">Subscription & refund details<Icon size={13} /></a></p></div>
+    <div class="plans-notes"><p>Local prices are shown before purchase in the app. Paid plans renew monthly until cancelled through your store. Monthly Vani allowances reset at the start of each UTC calendar month. In the latest version of the app, the daily limit resets at midnight in your phone’s time zone; earlier versions reset it at midnight UTC.</p><p>Pro and Max subscribers can also buy one-time Vani credit packs. <a href="/refund.html">Subscription & refund details<Icon size={13} /></a></p></div>
   </div>
 </section>
 <style>

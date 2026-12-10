@@ -23,7 +23,7 @@ category: "Policies & notices"
 
 <h2 id="3-accounts">3. Accounts</h2>
 <ul>
-  <li>You can use parts of the App without an account. An account is required to use Vani and to buy a subscription or credits. You can sign in with a phone number, Google or Apple (Apple on iPhone only). Phone sign-in is not available in every country: in Nepal, Mauritius, Sri Lanka and Qatar it is closed to new accounts and ends on 21 December 2026, and existing users there can switch their account to Google or Apple in Settings and keep it. If you cannot sign in after that date, contact support. You are responsible for keeping your sign-in method and device secure and for all activity that occurs on your account.</li>
+  <li>You can use parts of the App without an account. An account is required to use Vani and to buy a subscription or credits. You can sign in with a phone number, Google or Apple (Apple on iPhone and iPad only). Phone sign-in is not available in every country: in Nepal, Mauritius, Sri Lanka and Qatar it is closing to new accounts and ends on 21 December 2026, and existing users there can switch their account to Google or Apple in Settings and keep it. If you cannot sign in after that date, contact support. You are responsible for keeping your sign-in method and device secure and for all activity that occurs on your account.</li>
   <li>You agree to provide accurate information (including birth date, time, and place) and to update it if it changes.</li>
   <li>You must keep control of the phone number, Google account or Apple ID you sign in with.</li>
   <li>You may close your account at any time using the in-app account deletion option or the web request path at <a href="/delete-account.html">Account &amp; Data Deletion</a>.</li>
