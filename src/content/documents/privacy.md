@@ -12,7 +12,7 @@ category: "Policies & notices"
   <li>We use your birth details to make your charts and readings. <a href="#2-information-we-collect">What we collect</a></li>
   <li>When you ask Vani a question, your message, recent messages in that chat, the day's readings and the selected profile's birth details and current place go to our backend and to AI providers that write and check the answer. They don't use it to train their models. <a href="#4-categories-of-service-providers">Who we share it with</a></li>
   <li>We don't sell your personal information or share it for targeted advertising. Rewarded ads are requested as non-personalized. <a href="#2-information-we-collect">Ads</a></li>
-  <li>We keep your account, profiles and chats until you delete them. Accounts with no sign-in for 3 years are deleted. <a href="#6-data-retention">How long we keep it</a></li>
+  <li>We keep your account, profiles and chats until you delete them. Accounts with no sign-in for 3 years and no active subscription are deleted. <a href="#6-data-retention">How long we keep it</a></li>
   <li>You can delete your account in the App or by email, withdraw Vani consent, and, where ad consent applies, change your ad choices in Settings. <a href="#8-your-choices-and-rights">Your choices and rights</a></li>
   <li>Data is encrypted in transit, and our cloud providers encrypt what we store. We limit who can access it. <a href="#9-security">Security</a></li>
   <li>Questions or requests: <a href="mailto:support@gregforgelabs.com">support@gregforgelabs.com</a>. Users in India can also contact our Grievance Officer. <a href="#12-grievance-officer-india">Grievance Officer</a></li>
@@ -93,7 +93,7 @@ category: "Policies & notices"
 
 <h2 id="5-where-data-is-stored">5. Where your data is stored</h2>
 <p>Your profiles and current location are stored <strong>on your device</strong> in an on-device key-value store. This storage relies on your device's operating-system protections; we don't currently add separate app-level encryption to it. Saved profiles, including profiles you add for other people, are also stored in our cloud account store (Google Cloud Firestore), linked to your account.</p>
-<p>Vani chat history may be stored on your device and on our backend on every plan, including Free. How much history you see in the App depends on your plan. We keep backend conversations until you delete them, delete the related profile or delete your account, or until the account is deleted for inactivity (see Section 6). Each Vani message you send goes through our backend and our AI service provider to produce a reply.</p>
+<p>Vani chat history may be stored on your device and on our backend on every plan, including Free. How many chats you can save depends on your plan. We keep backend conversations until you delete them, delete the related profile or delete your account, or until the account is deleted for inactivity (see Section 6). Each Vani message you send goes through our backend and our AI service provider to produce a reply.</p>
 <p>Our crash diagnostics provider stores crash diagnostics. Our subscription-management provider and the app store store subscription entitlement records. Everything sent between the App, our backend and these providers is protected with TLS.</p>
 
 <h2 id="5a-international-data-transfers">5a. Sending data to other countries</h2>
@@ -103,7 +103,7 @@ category: "Policies & notices"
 <ul>
   <li><strong>Account, profiles and chats.</strong> We keep your account data, saved profiles and Vani chats until you delete them or delete your account (see Section 8). Records tied to your account, such as Vani reports, your consent record and usage counts, are deleted with the account. Deletion is subject to limited legal, security, fraud-prevention, dispute, tax and accounting retention needs.</li>
   <li><strong>Free-question record.</strong> Kept for 3 years after it was last used, including after you delete your account, as described in Section 2.</li>
-  <li><strong>Inactive accounts.</strong> If no one signs in to an account for 3 years, we delete the account automatically, with all its data.</li>
+  <li><strong>Inactive accounts.</strong> If no one signs in to an account for 3 years and it has no active subscription, we delete the account automatically, with all its data.</li>
   <li><strong>Copies on your device.</strong> These are removed when you clear app data or use the in-app deletion controls. Removing local data or uninstalling the App doesn't delete the cloud copies by itself; use the profile, chat or account deletion controls for those.</li>
   <li><strong>Short-lived records.</strong> Chat turn records, used to deliver a Vani reply if the App retries a request, are kept for 10 minutes. After an account is deleted, we keep a deletion guard record for 2 hours so requests still in progress can't recreate the account's data.</li>
   <li><strong>Backend logs.</strong> Operational logs such as timestamps, error traces, request metadata and abuse-prevention signals are kept for up to 30 days, unless we reasonably need them longer for security, fraud prevention, resolving disputes or legal compliance.</li>

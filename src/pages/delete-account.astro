@@ -18,7 +18,7 @@ const toc = [
   <h2 id="what-is-deleted">What we delete</h2>
   <p>When your request is verified and complete, we delete the account data we control, including:</p>
   <ul><li>Your sign-in account (Firebase Authentication).</li><li>Saved profiles and birth details in our account store.</li><li>Saved Vani chats, usage records, and unused Vani credits.</li><li>Backend entitlement, credit-grant, and content-report records associated with the account.</li></ul>
-  <p>Deleting in the app also clears the account’s data on that device. Store purchase records, and records held by independent service providers, may be kept under their own retention rules. If you need help with a privacy request to one of those providers, contact us; see the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <p>Deleting in the app also clears the account’s data on that device. We keep one small record of how many free Vani questions have been used, under one-way codes and with no name or chats, for 3 years after its last use, so deleting and re-creating an account doesn't reset them. Store purchase records, and records held by independent service providers, may be kept under their own retention rules. If you need help with a privacy request to one of those providers, contact us; see the <a href="/privacy.html">Privacy Policy</a>.</p>
   <h2 id="your-subscription">Cancel your subscription separately</h2>
   <p><strong>Deleting your account doesn’t cancel your subscription.</strong> Cancel it in the App Store or Google Play to stop future renewals:</p>
   <div class="actions"><a class="button secondary" href={site.subscriptions.ios}>Apple subscriptions</a><a class="button secondary" href={site.subscriptions.android}>Google Play subscriptions</a></div>
@@ -27,7 +27,7 @@ const toc = [
   <p>Deletion can’t clear copies stored on your other devices. To remove them, clear the app’s data or uninstall the app on each device. A deletion request by email doesn’t clear data stored on your phone.</p>
   <h2 id="timing">How long it takes</h2>
   <p>Deleting in the app normally finishes as soon as you confirm. If it fails, check your connection and try again, or contact support. We aim to complete email requests within 7 days after we verify that the account is yours.</p>
-  <p>We may keep or de-identify a few records for security, fraud prevention, disputes, tax, accounting, platform requirements or legal obligations, as described in the <a href="/privacy.html">Privacy Policy</a>. Accounts with no sign-in for 3 years are deleted automatically, with all their data.</p>
+  <p>We may keep or de-identify a few records for security, fraud prevention, disputes, tax, accounting, platform requirements or legal obligations, as described in the <a href="/privacy.html">Privacy Policy</a>. Accounts with no sign-in for 3 years and no active subscription are deleted automatically, with all their data.</p>
   <h2 id="contact">Need help?</h2><p><a href={`mailto:${site.email}`}>{site.email}</a></p>
 </DocumentLayout>
 <style>
