@@ -4,7 +4,7 @@ Where the site's facts come from, what is still open, and the checks to repeat w
 
 ## Audience and tone
 
-Readers are Indian users, the diaspora and people new to Vedic astrology. Explain terms on first use in plain English: birth chart (kundli), daily almanac (panchang), auspicious timing (muhurta). Keep astronomical calculation separate from astrological interpretation; never present readings or match scores as validated predictions. The homepage stays short; deeper explanations live in the FAQ (`src/data/faq.ts`, shared by both pages, so never copy an answer into the homepage).
+Readers are Indian users, the diaspora and people new to Vedic astrology. Explain terms on first use in plain English: birth chart (kundli), daily almanac (panchang), auspicious timing (muhurta). Keep astronomical calculation separate from astrological interpretation; never present readings or match scores as validated predictions. Policies and help pages use a plain "we/you" voice with contractions (app `docs/EDITORIAL-GUIDE.md` Part 5). The Privacy Policy and Terms open with "The short version", whose bullets link to their sections, and a line saying the full text applies; keep the summaries in step when a section changes. Visible headings may be plain, but section ids stay fixed. The homepage stays short; deeper explanations live in the FAQ (`src/data/faq.ts`, shared by both pages, so never copy an answer into the homepage).
 
 ## Product facts and their sources
 

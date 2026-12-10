@@ -4,30 +4,30 @@ import { site } from '../data/site';
 const deletionLink = `mailto:${site.email}?subject=${encodeURIComponent('AstroDyuti Account Deletion Request')}&body=${encodeURIComponent('Please delete my AstroDyuti account and associated data.\n\nThe phone number (with country code) or email address you sign in with:\n')}`;
 const toc = [
   { id: 'how-to-request-deletion', title: 'Request deletion' },
-  { id: 'what-is-deleted', title: 'What is removed' },
+  { id: 'what-is-deleted', title: 'What we delete' },
   { id: 'your-subscription', title: 'Cancel your subscription' },
   { id: 'local-data-on-your-device', title: 'Other devices' },
-  { id: 'timing', title: 'Timing & retention' },
+  { id: 'timing', title: 'How long it takes' },
 ];
 ---
 <DocumentLayout title="Account & data deletion" description="Delete your AstroDyuti account in the app, or request help by email. Includes subscriptions, local data, and retention details." category="Your account" updated="2026-12-07" toc={toc}>
-  <p>You can request permanent deletion of your AstroDyuti account and the associated data we control. The quickest route is in the app. If you cannot access it, use the email option below.</p>
+  <p>You can permanently delete your AstroDyuti account and the data we control for it. The quickest way is in the app. If you can’t use the app, email us.</p>
   <h2 id="how-to-request-deletion">Request deletion</h2>
-  <ol class="deletion-steps"><li>Open AstroDyuti and go to <strong>Settings</strong>.</li><li>Choose <strong>Delete Account</strong>.</li><li>Confirm it’s you (sign in again with Google or Apple, or enter the code we text to your phone). An account that uses Apple can be deleted in the App only on an iPhone or iPad and confirm deletion. Keep the app open until it confirms the request has completed.</li></ol>
-  <div class="callout"><p><strong>Can’t access the app?</strong> Email us with the subject <strong>AstroDyuti Account Deletion Request</strong> and the phone number (with country code) or email address you sign in with. If you hid your email with Sign in with Apple, delete the account in the App on your iPhone, or tell us roughly when you signed up and which device you use. We may ask for additional information to verify ownership, for example to confirm the request from the App, or, where phone sign-in is still available, with a code we send to the account’s phone number for this purpose. Never send us the code the app texts you when you sign in.</p><div class="actions"><a class="button" href={deletionLink}>Email deletion support</a></div></div>
-  <h2 id="what-is-deleted">What is removed</h2>
-  <p>Once your request is verified and completed, deletion removes the account data we control, including:</p>
-  <ul><li>Your Firebase authentication account.</li><li>Saved profiles and birth-chart details in our account store.</li><li>Saved Vani conversations, usage records, and unused Vani credits.</li><li>Backend entitlement, credit-grant, and content-report records associated with the account.</li></ul>
-  <p>In-app deletion also clears local account data on the device where you complete it. Store purchase records and records held by independent service providers may be subject to their own retention requirements. Contact us if you need assistance with a provider-related privacy request; see the <a href="/privacy.html">Privacy Policy</a>.</p>
-  <h2 id="your-subscription">Cancel an active subscription separately</h2>
-  <p><strong>Account deletion does not cancel a subscription.</strong> Cancel it through the store to stop future renewals:</p>
+  <ol class="deletion-steps"><li>Open AstroDyuti and go to <strong>Settings</strong>.</li><li>Choose <strong>Delete account</strong>.</li><li>Confirm it’s you: sign in again with Google or Apple, or enter the code we text to your phone. If phone sign-in has ended in your country, the app deletes the account without a code. You can delete an account that uses Apple in the app only on an iPhone or iPad.</li><li>Confirm the deletion. Keep the app open until it says your account is deleted.</li></ol>
+  <div class="callout"><p><strong>Can’t use the app?</strong> Email us with the subject <strong>AstroDyuti Account Deletion Request</strong> and the phone number (with country code) or email address you sign in with. If you hid your email with Sign in with Apple, delete the account in the app on your iPhone, or tell us roughly when you signed up and which device you use. We may ask for more information to check that the account is yours, for example a confirmation from the app or, where phone sign-in still works, a code we send to the account’s phone number for this purpose. Never send us the code the app texts you when you sign in.</p><div class="actions"><a class="button" href={deletionLink}>Email deletion support</a></div></div>
+  <h2 id="what-is-deleted">What we delete</h2>
+  <p>When your request is verified and complete, we delete the account data we control, including:</p>
+  <ul><li>Your sign-in account (Firebase Authentication).</li><li>Saved profiles and birth details in our account store.</li><li>Saved Vani conversations, usage records, and unused Vani credits.</li><li>Backend entitlement, credit-grant, and content-report records associated with the account.</li></ul>
+  <p>Deleting in the app also clears the account’s data on that device. Store purchase records, and records held by independent service providers, may be kept under their own retention rules. If you need help with a privacy request to one of those providers, contact us; see the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <h2 id="your-subscription">Cancel your subscription separately</h2>
+  <p><strong>Deleting your account doesn’t cancel your subscription.</strong> Cancel it in the App Store or Google Play to stop future renewals:</p>
   <div class="actions"><a class="button secondary" href={site.subscriptions.ios}>Apple subscriptions</a><a class="button secondary" href={site.subscriptions.android}>Google Play subscriptions</a></div>
-  <p>Unused Vani credits cannot be restored after deletion. See <a href="/refund.html">Subscription &amp; Refund Terms</a>.</p>
+  <p>Unused Vani credits can’t be restored after deletion. See <a href="/refund.html">Refund &amp; Subscription Terms</a>.</p>
   <h2 id="local-data-on-your-device">Local data on other devices</h2>
-  <p>Deletion cannot remotely clear every local copy on another device. Remove local data there by clearing app data or uninstalling the app. An email-assisted deletion request does not itself clear data stored on your phone.</p>
-  <h2 id="timing">Timing &amp; retention</h2>
-  <p>In-app deletion normally completes during the verified deletion flow. If it fails, retry when connected or contact support. We aim to complete email-assisted requests within 7 days after verifying account ownership.</p>
-  <p>Limited records may be retained or de-identified for security, fraud prevention, disputes, tax, accounting, platform requirements, or legal obligations, as described in the <a href="/privacy.html">Privacy Policy</a>. Accounts with no sign-in for 3 years are deleted automatically, with all their data.</p>
+  <p>Deletion can’t clear copies stored on your other devices. To remove them, clear the app’s data or uninstall the app on each device. A deletion request by email doesn’t clear data stored on your phone.</p>
+  <h2 id="timing">How long it takes</h2>
+  <p>Deleting in the app normally finishes as soon as you confirm. If it fails, check your connection and try again, or contact support. We aim to complete email requests within 7 days after we verify that the account is yours.</p>
+  <p>We may keep or de-identify a few records for security, fraud prevention, disputes, tax, accounting, platform requirements or legal obligations, as described in the <a href="/privacy.html">Privacy Policy</a>. Accounts with no sign-in for 3 years are deleted automatically, with all their data.</p>
   <h2 id="contact">Need help?</h2><p><a href={`mailto:${site.email}`}>{site.email}</a></p>
 </DocumentLayout>
 <style>

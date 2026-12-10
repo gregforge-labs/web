@@ -12,7 +12,7 @@ category: "Policies & notices"
 
 <h2 id="2-features-we-have-implemented">2. Features we have implemented</h2>
 <ul>
-  <li><strong>Mobile App.</strong> The App includes accessibility labels on interactive controls, configurable language (English, Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Marathi, and Gujarati), and platform accessibility support. Support can vary by screen, device, and assistive technology; please report a barrier so we can investigate the affected flow.</li>
+  <li><strong>Mobile App.</strong> The App includes accessibility labels on interactive controls, configurable language (English, Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Marathi, and Gujarati), and platform accessibility support. Support can vary by screen, device and assistive technology. If something doesn’t work for you, tell us and we’ll look into it.</li>
   <li><strong>Website.</strong> Semantic page landmarks, a skip-to-content link, labelled desktop and mobile navigation, keyboard-operable menus and FAQ disclosures, visible focus indicators, responsive text and layouts, and reduced-motion support. The website has no automatically playing media or flashing content. We check contrast, keyboard access, and mobile reflow as part of website validation.</li>
 </ul>
 
@@ -23,7 +23,7 @@ category: "Policies & notices"
 </ul>
 
 <h2 id="4-reporting-a-barrier">4. Reporting a barrier</h2>
-<p>If you cannot access or use any part of the Services because of a disability, please contact us. Tell us what you were trying to do, what device and assistive technology you are using, and what failed. We will respond within a reasonable time and, where the barrier is in our control, work to resolve it in a future release.</p>
+<p>If you can’t access or use any part of the Services because of a disability, contact us. Tell us what you were trying to do, which device and assistive technology you use, and what failed. We’ll respond within a reasonable time and, where the barrier is in our control, work to resolve it in a future release.</p>
 <div class="actions">
   <a class="button" href="mailto:support@gregforgelabs.com?subject=AstroDyuti%20Accessibility%20Feedback">Email accessibility</a>
 </div>
