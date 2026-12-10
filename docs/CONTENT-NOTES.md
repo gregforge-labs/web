@@ -30,7 +30,7 @@ From the November 2026 rewrite and the 2026-12-07 compliance pass; recheck if th
 - Retention: data is kept until the user deletes it; accounts with no sign-in for 3 years are deleted (backend `maintenance/inactive_accounts.py`). Chat turn records 10 minutes, deletion guard 2 hours, logs up to 30 days.
 - No account is needed to start (app 1.2.0, live in both stores 2026-12-10); an account is needed only for Vani and purchases. FAQ, home trust card and Terms §3 say so.
 - Free-question record (privacy policy, published 2026-12-10): the backend keeps one-way codes of phone number, Google/Apple sign-in and the app's device ID with a count, for 3 years after last use, through account deletion.
-- AI processing names only "AI service providers"; the free plan's answers may come from a different provider than paid plans (app 1.2.0+), and every answer is checked before it is shown.
+- AI processing names only "AI service providers"; the free plan's answers may come from a different provider than paid plans (app 1.2.0+), and those free-plan answers are checked by the main provider before they are shown.
 - Refunds follow each store's rules; no automatic refund promise. The free allotment "may not be refreshed" by recreating an account.
 - The EU ODR platform is closed; terms link to the [Commission's dispute-resolution bodies](https://consumer-redress.ec.europa.eu/dispute-resolution-bodies) (`scripts/check-site.mjs` fails on the old ODR link). Refund references: [Google Play refund policy](https://support.google.com/googleplay/answer/15574908).
 
