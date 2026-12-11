@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
 description: "AstroDyuti privacy policy covering sign-in with a phone number, Google or Apple, birth data, Vani chats, AI processing, purchases, ads, retention, and deletion."
-updated: "2026-12-10"
+updated: "2026-12-11"
 category: "Policies & notices"
 ---
 
@@ -103,6 +103,7 @@ category: "Policies & notices"
 <ul>
   <li><strong>Account, profiles and chats.</strong> We keep your account data, saved profiles and Vani chats until you delete them or delete your account (see Section 8). Records tied to your account, such as Vani reports, your consent record and usage counts, are deleted with the account. Deletion is subject to limited legal, security, fraud-prevention, dispute, tax and accounting retention needs.</li>
   <li><strong>Free-question record.</strong> Kept for 3 years after it was last used, including after you delete your account, as described in Section 2.</li>
+  <li><strong>Active subscription after deletion.</strong> Deleting your account doesn't cancel a subscription in the App Store or Google Play. If your plan is still active or set to renew when you delete your account, we keep a small record of it (the plan, the store's product code, its end date and the deleted account's internal ID; no name, contact details, chats or birth details) so that if you sign up again and restore your purchase, the plan you're still paying for moves to your new account. It's erased automatically 60 days after the plan ends.</li>
   <li><strong>Inactive accounts.</strong> If no one signs in to an account for 3 years and it has no active subscription, we delete the account automatically, with all its data.</li>
   <li><strong>Copies on your device.</strong> These are removed when you clear app data or use the in-app deletion controls. Removing local data or uninstalling the App doesn't delete the cloud copies by itself; use the profile, chat or account deletion controls for those.</li>
   <li><strong>Short-lived records.</strong> Chat turn records, used to deliver a Vani reply if the App retries a request, are kept for 10 minutes. After an account is deleted, we keep a deletion guard record for 2 hours so requests still in progress can't recreate the account's data.</li>
