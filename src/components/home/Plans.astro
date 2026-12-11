@@ -2,8 +2,8 @@
 import { plans } from '../../data/site';
 import Icon from '../Icon.astro';
 const cards = [
-  { ...plans.free, id: 'free', label: 'Start exploring', tagline: 'Get to know your chart.', allowance: `${plans.free.questions} Vani questions`, period: 'In total, to get you started', features: ['Daily reading, Birth Snapshot & panchang', 'More chapters after a short rewarded ad', 'Some advanced chapters need a paid plan', `${plans.free.profiles} profile`], button: 'Start for free' },
-  { ...plans.basic, id: 'basic', label: 'Every chapter, no ads', tagline: 'Read it all, your way.', allowance: `${plans.basic.questions} Vani questions`, period: 'In total, the same as Free', features: ['Every chapter open, including advanced methods', 'An ad-free experience', `${plans.basic.profiles} profile`], button: 'Explore Basic' },
+  { ...plans.free, id: 'free', label: 'Start exploring', tagline: 'Get to know your chart.', allowance: `${plans.free.questions} Vani questions`, period: 'In total, to get you started', features: ['Daily reading, Birth Snapshot & panchang', 'More chapters after a short rewarded ad', `${plans.free.profiles} profile`], button: 'Start for free' },
+  { ...plans.basic, id: 'basic', label: 'Every chapter, no ads', tagline: 'Read it all, your way.', allowance: `${plans.basic.questions} Vani questions`, period: 'In total, to try Vani', features: ['Every chapter open, including advanced methods', 'An ad-free experience', `${plans.basic.profiles} profile`], button: 'Explore Basic' },
   { ...plans.pro, id: 'pro', label: 'More room to explore', tagline: 'Make it part of your day.', allowance: `${plans.pro.questions} Vani questions`, period: `Per calendar month · up to ${plans.pro.daily} a day`, features: ['Every chapter open, including advanced methods', 'An ad-free experience', `${plans.pro.profiles} profiles`, `${plans.pro.savedChats} saved chats`], button: 'Explore Pro' },
   { ...plans.max, id: 'max', label: 'For a closer look', tagline: 'Go deeper. Bring family.', allowance: `${plans.max.questions} Vani questions`, period: `Per calendar month · up to ${plans.max.daily} a day`, features: ['Every chapter open, including advanced methods', 'An ad-free experience', `${plans.max.profiles} profiles`, `${plans.max.savedChats} saved chats`], button: 'Explore Max' },
 ];
@@ -18,7 +18,7 @@ const cards = [
       <a class:list={['button', { secondary: plan.id !== 'pro' }]} href="/get.html">{plan.button}<Icon size={15} /></a>
       <p class="purchase-label">{plan.id === 'free' ? 'No subscription required' : 'Monthly subscription · local price in app'}</p>
     </article>)}</div>
-    <div class="plans-notes"><p>The app shows your local price before you buy. Paid plans renew every month unless you cancel in the App Store or Google Play at least 24 hours before the current period ends. Upgrades start at once; downgrades start at your next renewal. Monthly Vani allowances reset at the start of each UTC calendar month. In the latest version of the app, the daily limit resets at midnight in your phone’s time zone; earlier versions reset it at midnight UTC.</p><p>Pro and Max subscribers can also buy one-time Vani credit packs. <a href="/refund.html">Subscriptions and refunds<Icon size={13} /></a></p></div>
+    <div class="plans-notes"><p>The app shows your local price before you buy. Paid plans renew every month unless you cancel in the App Store or Google Play at least 24 hours before the current period ends. Upgrades start at once; downgrades start at your next renewal. Monthly Vani questions refresh on the first of each month (UTC). On current versions of the app, the daily limit resets at midnight where you are.</p><p>Pro and Max subscribers can also buy one-time Vani credit packs. <a href="/refund.html">Subscriptions and refunds<Icon size={13} /></a></p></div>
   </div>
 </section>
 <style>
@@ -31,7 +31,7 @@ const cards = [
   .plan-allowance { display: grid; gap: 5px; margin-top: 26px; padding-block: 19px; border-block: 1px solid var(--line); }
   .plan-allowance strong { font-size: 20px; font-weight: 500; letter-spacing: -.02em; }
   .plan-allowance span { color: var(--muted); font-size: 11px; }
-  .plan-card ul { display: grid; gap: 13px; padding: 0; margin: 24px 0 28px; list-style: none; flex: 1; }
+  .plan-card ul { display: grid; align-content: start; gap: 13px; padding: 0; margin: 24px 0 28px; list-style: none; flex: 1; }
   .plan-card li { display: flex; align-items: baseline; gap: 9px; color: #51584a; font-size: 12px; line-height: 1.8; }
   .plan-card li svg { flex-shrink: 0; color: var(--green); align-self: flex-start; margin-top: 2px; }
   .plan-card .button { font-size: 13px; }
