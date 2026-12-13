@@ -14,10 +14,10 @@ category: "Policies & notices"
 
 <h2 id="2-subscription-basics">2. How subscriptions work</h2>
 <ul>
-  <li><strong>Automatic renewal.</strong> Subscriptions renew automatically at the end of each billing period shown when you buy, unless you cancel at least 24 hours before the current period ends. If we offer a longer billing period in the future, the same rules apply.</li>
+  <li><strong>Automatic renewal.</strong> Subscriptions renew automatically at the end of each billing period shown when you buy, unless you cancel at least 24 hours before the current period ends.</li>
   <li><strong>Price changes.</strong> We may change subscription prices. Where the law or store policy requires it, we'll tell you in advance and you can cancel before the new price takes effect.</li>
   <li><strong>Trials.</strong> The App doesn't currently offer free trials. If we offer one, the subscription starts automatically when the trial ends unless you cancel first, and you can use a trial only once per account.</li>
-  <li><strong>Changing plans.</strong> Upgrades start at once, with proration where the store supports it. Downgrades start at your next renewal. Change your plan in the store that bills it: a plan bought on an iPhone or iPad is changed in the App Store, and one bought on Android in Google Play.</li>
+  <li><strong>Changing plans.</strong> Upgrades start at once, with proration where the store supports it. Downgrades start at your next renewal. Moving from monthly to yearly billing starts at once, with the unused part of your month counted toward the year; moving from yearly to monthly starts when the year ends. Change your plan in the store that bills it: a plan bought on an iPhone or iPad is changed in the App Store, and one bought on Android in Google Play.</li>
   <li><strong>Features that depend on providers.</strong> Some paid benefits may depend on third-party AI, cloud, app-store or data providers. If a provider changes, becomes unavailable or changes its terms, we may replace, change, limit or stop the affected features.</li>
 </ul>
 
