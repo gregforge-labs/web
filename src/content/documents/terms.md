@@ -1,7 +1,7 @@
 ---
 title: "Terms of Service"
 description: "Terms of Service for the AstroDyuti Vedic astrology mobile application and related services by Gregforge Labs LLC."
-updated: "2026-12-10"
+updated: "2026-12-13"
 category: "Policies & notices"
 ---
 
@@ -13,7 +13,7 @@ category: "Policies & notices"
   <li>You can use parts of the App without an account. You need one to use Vani and to buy a subscription or credits. <a href="#3-accounts">Your account</a></li>
   <li>Readings and Vani's answers are for reflection and learning. They aren't professional advice, and AI answers can be wrong. <a href="#6-no-professional-advice">No professional advice</a></li>
   <li>What you type stays yours. You let us use it only as needed to run, secure, support and improve the Service. <a href="#7-user-content">Your content</a></li>
-  <li>Paid plans are monthly subscriptions that renew until you cancel in the App Store or Google Play. Cancel at least 24 hours before the period ends to avoid the next charge. <a href="#10-subscriptions-and-purchases">Subscriptions and purchases</a></li>
+  <li>Paid plans are subscriptions that renew for the period shown when you buy, until you cancel in the App Store or Google Play. Cancel at least 24 hours before the period ends to avoid the next charge. <a href="#10-subscriptions-and-purchases">Subscriptions and purchases</a></li>
   <li>Don't misuse the App, for example with bots, by bypassing limits, or with extra accounts to get more free Vani questions. <a href="#5-acceptable-use">Acceptable use</a></li>
   <li>Our liability is limited. In the United States, disputes go to individual arbitration unless you opt out within 30 days; different rules apply in India, the EEA, the UK and Switzerland. <a href="#16-governing-law-dispute-resolution-arbitration-class-waiver">Disputes</a></li>
 </ul>
@@ -84,7 +84,7 @@ category: "Policies & notices"
 <p>Paid features, in-app purchases and subscriptions in the App are sold through the app store or payment channel shown when you buy. Pricing, billing, renewals, refunds, taxes and cancellation are governed by the store's rules and our <a href="/refund.html">Refund &amp; Subscription Terms</a>, which are part of these Terms by reference. To manage or cancel a subscription, see the App or <a href="/refund.html#cancel">How to cancel</a>.</p>
 
 <h3>10.1 Automatic renewal</h3>
-<p>Paid subscriptions to the App are <strong>monthly subscriptions that renew automatically</strong>. By subscribing, you authorize the app store (Apple App Store or Google Play) to charge the price shown at purchase to your store account's payment method at the start of each billing period until you cancel. Cancellation takes effect at the end of the current billing period, and you keep paid features until then. To avoid the next renewal, cancel in the app store at least 24 hours before the period ends. The App doesn't charge your payment method; the store does.</p>
+<p>Paid subscriptions to the App <strong>renew automatically</strong> for the billing period shown when you buy. By subscribing, you authorize the app store (Apple App Store or Google Play) to charge the price shown at purchase to your store account's payment method at the start of each billing period until you cancel. Cancellation takes effect at the end of the current billing period, and you keep paid features until then. To avoid the next renewal, cancel in the app store at least 24 hours before the period ends. The App doesn't charge your payment method; the store does.</p>
 
 <h3>10.2 Paid plans and how Vani questions are counted</h3>
 <p>The App offers three subscription plans (<strong>Basic</strong>, <strong>Pro</strong> and <strong>Max</strong>). All three unlock the same premium features and remove the optional rewarded ads that free users may see. Basic keeps the free Vani allowance (a set number of questions in total, not monthly) and one profile. Pro and Max differ mainly in the number of Vani questions ("<strong>Vani questions</strong>") included each calendar month and in the daily limit. A Vani question is one message you send and Vani's reply, whatever its length. On Pro and Max, counts reset on the first day of each calendar month (UTC), and you can see them in the App at any time. If you move to a higher plan mid-month, you get the higher plan's allowance from then on; unused questions from earlier months don't carry over. Reaching your monthly Vani limit doesn't entitle you to a refund: other premium features stay available for the rest of the period, and your allowance refreshes at the start of the next month.</p>

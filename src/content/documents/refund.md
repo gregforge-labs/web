@@ -1,7 +1,7 @@
 ---
 title: "Refund & Subscription Terms"
 description: "AstroDyuti subscription, cancellation, refund, Vani credit, and app-store billing terms for Pro and Max plans."
-updated: "2026-12-07"
+updated: "2026-12-13"
 category: "Policies & notices"
 ---
 
@@ -14,7 +14,7 @@ category: "Policies & notices"
 
 <h2 id="2-subscription-basics">2. How subscriptions work</h2>
 <ul>
-  <li><strong>Automatic renewal.</strong> Subscriptions are currently monthly. They renew automatically at the end of each billing period, or as stated when you buy, unless you cancel at least 24 hours before the current period ends. If we offer a longer billing period in the future, the same rules apply.</li>
+  <li><strong>Automatic renewal.</strong> Subscriptions renew automatically at the end of each billing period shown when you buy, unless you cancel at least 24 hours before the current period ends. If we offer a longer billing period in the future, the same rules apply.</li>
   <li><strong>Price changes.</strong> We may change subscription prices. Where the law or store policy requires it, we'll tell you in advance and you can cancel before the new price takes effect.</li>
   <li><strong>Trials.</strong> The App doesn't currently offer free trials. If we offer one, the subscription starts automatically when the trial ends unless you cancel first, and you can use a trial only once per account.</li>
   <li><strong>Changing plans.</strong> Upgrades start at once, with proration where the store supports it. Downgrades start at your next renewal. Change your plan in the store that bills it: a plan bought on an iPhone or iPad is changed in the App Store, and one bought on Android in Google Play.</li>
@@ -40,7 +40,7 @@ category: "Policies & notices"
 <p>For purchases made directly from us outside the stores, we consider refunds case by case; contact <a href="mailto:support@gregforgelabs.com">support@gregforgelabs.com</a>. Except where law or platform policy requires, refunds aren't available for billing periods already used.</p>
 
 <h2 id="5-what-you-get-with-a-paid-tier">5. What you get with a paid plan</h2>
-<p>The App offers three paid monthly subscription plans that renew automatically: <strong>Basic</strong>, <strong>Pro</strong> and <strong>Max</strong>. All three unlock the same premium features (full Vedic Kundli chapters including divisional charts, Jaimini, multiple dasha systems, sade-sati and tajaka readings; full Vastu module; full 36-guna compatibility analysis; deeper Panchang interpretations; muhūrta search), and all three remove the optional rewarded ads that free users may see. Basic doesn't include a monthly Vani allowance or extra profiles: it has the same lifetime Vani allowance as the Free plan, and one profile. Pro and Max differ mainly in the number of <strong>Vani questions</strong> included each calendar month and in the daily limit (Max has a larger monthly allowance and a higher daily limit than Pro), with a few extra perks on the higher plan (more saved chats and more saved profiles). The App shows each plan's current allowances, prices and perks when you buy, and they may change over time. Where a material paid benefit is removed during an active subscription period, we will provide a reasonable remedy where required by platform policy or applicable law.</p>
+<p>The App offers three paid subscription plans that renew automatically: <strong>Basic</strong>, <strong>Pro</strong> and <strong>Max</strong>. All three unlock the same premium features (full Vedic Kundli chapters including divisional charts, Jaimini, multiple dasha systems, sade-sati and tajaka readings; full Vastu module; full 36-guna compatibility analysis; deeper Panchang interpretations; muhūrta search), and all three remove the optional rewarded ads that free users may see. Basic doesn't include a monthly Vani allowance or extra profiles: it has the same lifetime Vani allowance as the Free plan, and one profile. Pro and Max differ mainly in the number of <strong>Vani questions</strong> included each calendar month and in the daily limit (Max has a larger monthly allowance and a higher daily limit than Pro), with a few extra perks on the higher plan (more saved chats and more saved profiles). The App shows each plan's current allowances, prices and perks when you buy, and they may change over time. Where a material paid benefit is removed during an active subscription period, we will provide a reasonable remedy where required by platform policy or applicable law.</p>
 
 <p>Free users can unlock eligible readings, chapters, Match reports and muhurta searches by watching optional rewarded ads. Notifications are available on every plan. Paid plans give you their included benefits without watching rewarded ads. If you cancel a subscription, the App returns to the Free plan at the end of the current billing period.</p>
 

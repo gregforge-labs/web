@@ -16,9 +16,9 @@ const cards = [
       <div class="plan-allowance"><strong>{plan.allowance}</strong><span>{plan.period}</span></div>
       <ul>{plan.features.map((feature) => <li><Icon name="check" size={16} />{feature}</li>)}</ul>
       <a class:list={['button', { secondary: plan.id !== 'pro' }]} href="/get.html">{plan.button}<Icon size={15} /></a>
-      <p class="purchase-label">{plan.id === 'free' ? 'No subscription required' : 'Monthly subscription · local price in app'}</p>
+      <p class="purchase-label">{plan.id === 'free' ? 'No subscription required' : 'Subscription · local price in app'}</p>
     </article>)}</div>
-    <div class="plans-notes"><p>The app shows your local price before you buy. Paid plans renew every month unless you cancel in the App Store or Google Play at least 24 hours before the current period ends. Upgrades start at once; downgrades start at your next renewal. Monthly Vani questions refresh on the first of each month (UTC). On current versions of the app, the daily limit resets at midnight where you are.</p><p>Pro and Max subscribers can also buy one-time Vani credit packs. <a href="/refund.html">Subscriptions and refunds<Icon size={13} /></a></p></div>
+    <div class="plans-notes"><p>The app shows your local price before you buy. Paid plans renew at the end of each billing period unless you cancel in the App Store or Google Play at least 24 hours before the current period ends. Upgrades start at once; downgrades start at your next renewal. Monthly Vani questions refresh on the first of each month (UTC). On current versions of the app, the daily limit resets at midnight where you are.</p><p>Pro and Max subscribers can also buy one-time Vani credit packs. <a href="/refund.html">Subscriptions and refunds<Icon size={13} /></a></p></div>
   </div>
 </section>
 <style>
