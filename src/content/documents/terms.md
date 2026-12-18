@@ -1,7 +1,7 @@
 ---
 title: "Terms of Service"
 description: "Terms of Service for the AstroDyuti Vedic astrology mobile application and related services by Gregforge Labs LLC."
-updated: "2026-12-13"
+updated: "2026-12-18"
 category: "Policies & notices"
 ---
 
@@ -33,7 +33,7 @@ category: "Policies & notices"
 
 <h2 id="3-accounts">3. Your account</h2>
 <ul>
-  <li>You can use parts of the App without an account. You need an account to use Vani and to buy a subscription or credits. You can sign in with a phone number, Google or Apple (Apple on iPhone and iPad only). Phone sign-in isn't available in every country. In Nepal, Mauritius, Sri Lanka and Qatar it's closing to new accounts and ends on 21 December 2026; existing users there can switch their account to Google or Apple in Settings and keep it. If you can't sign in after that date, contact support. You're responsible for keeping your sign-in method and device secure, and for all activity on your account.</li>
+  <li>You can use parts of the App without an account. You need an account to use Vani and to buy a subscription or credits. You can sign in with a phone number, Google or Apple (Apple on iPhone and iPad only). Phone sign-in isn't available in every country; where it isn't, use Google or Apple. You're responsible for keeping your sign-in method and device secure, and for all activity on your account.</li>
   <li>You agree to give accurate information (including birth date, time and place) and to update it if it changes.</li>
   <li>You must keep control of the phone number, Google account or Apple Account you sign in with.</li>
   <li>You can close your account at any time with Delete account in the App, or by following <a href="/delete-account.html">Account &amp; Data Deletion</a>.</li>
