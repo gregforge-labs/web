@@ -39,6 +39,8 @@ From the November 2026 rewrite and the 2026-12-07 compliance pass; recheck if th
 
 - **Legal pass for the new countries (2026-12-19):** EULA §10 follows Terms §16; Terms §14 has the non-excludable-liability and EEA/UK/Swiss consumer carve-out, §15 "to the extent the law allows", §16.4 lets users elsewhere use their courts where local consumer law allows; privacy names the controller, a rights paragraph for everywhere else, a one-month reply time and transfer safeguards for non-European laws; refund explains the EEA/UK 14-day withdrawal right through the stores. Not done (owner): no EU/UK/Swiss representative (GDPR art. 27), no Brazil encarregado beyond the support address, no Kenya/Philippines registration.
 
+- **When app 1.4.1 is live** (in review since 2026-12-19): the sign-in FAQ (`faq.ts`, "Google, Apple on iPhone or iPad, or, in some countries, your phone number") can add that the app asks for your country first.
+
 ## Open items
 
 - **3-year inactivity deletion:** the policy states it; the backend script exists but is not scheduled yet. It must run before July 2029 (see the backend's `docs/DEPLOYMENT.md`).
