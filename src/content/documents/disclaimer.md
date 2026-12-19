@@ -1,7 +1,7 @@
 ---
 title: "Disclaimer"
 description: "Important limitations and guidance for using AstroDyuti Vedic astrology readings, forecasts, matching, Muhurta, and Vani AI."
-updated: "2026-08-05"
+updated: "2026-12-19"
 category: "Policies & notices"
 ---
 
@@ -12,7 +12,7 @@ category: "Policies & notices"
 
 
 <div class="callout">
-  <strong>If you are in crisis</strong>, close the App and contact your local emergency number, a crisis hotline, or a qualified clinician immediately. In the United States dial or text <strong>988</strong>. In India dial <strong>112</strong> or contact iCall at <strong>+91 9152987821</strong>. Elsewhere, consult a country-specific directory of emergency services. The App does not detect, monitor, or escalate emergencies.
+  <strong>If you are in crisis</strong>, close the App and contact your local emergency number, a crisis hotline, or a qualified clinician immediately. In the United States dial or text <strong>988</strong>. In the EU and many other countries dial <strong>112</strong>. In the UK dial <strong>999</strong> or call Samaritans on <strong>116 123</strong>. In India dial <strong>112</strong> or contact iCall at <strong>+91 9152987821</strong>. Elsewhere, consult a country-specific directory of emergency services. The App does not detect, monitor, or escalate emergencies.
 </div>
 
 <h2 id="1-entertainment-and-educational-use-only">1. Entertainment and Educational Use Only</h2>
@@ -34,7 +34,7 @@ category: "Policies & notices"
 <p>Any remedy, mantra, donation suggestion, fast, gemstone, yantra, color, or ritual mentioned in the App is provided for cultural and educational reference. The App does not verify the safety, suitability, dosage, sourcing, or efficacy of any physical remedy. Consult a qualified physician before fasting, restricting diet, ingesting any herb or supplement, or wearing any gemstone if you have a medical condition, are pregnant, are breastfeeding, are a minor, or are taking medication.</p>
 
 <h2 id="5-individual-responsibility">5. Individual Responsibility</h2>
-<p>You are solely responsible for any action you take, any decision you make, and any consequence that follows from your use of the App. By using the App you acknowledge and agree that Gregforge Labs LLC is not liable for any outcome arising from reliance on App content, including but not limited to financial loss, emotional distress, relationship changes, career outcomes, health outcomes, missed opportunities, or any other loss. See the limitation-of-liability provisions in our <a href="/terms.html">Terms of Service</a>.</p>
+<p>You are solely responsible for any action you take, any decision you make, and any consequence that follows from your use of the App. By using the App you acknowledge and agree that, to the extent the law allows, Gregforge Labs LLC is not liable for any outcome arising from reliance on App content, including but not limited to financial loss, emotional distress, relationship changes, career outcomes, health outcomes, missed opportunities, or any other loss. See the limitation-of-liability provisions in our <a href="/terms.html">Terms of Service</a>.</p>
 
 <h2 id="6-no-replacement-for-human-judgement">6. No Replacement for Human Judgement</h2>
 <p>Astrology of any tradition is not a validated science. Historical texts, teacher lineages, and software implementations disagree on many points. Where the App offers guidance that conflicts with your own judgment, the advice of trusted people in your life, or the advice of a qualified professional, <strong>defer to the latter</strong>.</p>

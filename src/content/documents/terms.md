@@ -1,7 +1,7 @@
 ---
 title: "Terms of Service"
 description: "Terms of Service for the AstroDyuti Vedic astrology mobile application and related services by Gregforge Labs LLC."
-updated: "2026-12-18"
+updated: "2026-12-19"
 category: "Policies & notices"
 ---
 
@@ -15,7 +15,7 @@ category: "Policies & notices"
   <li>What you type stays yours. You let us use it only as needed to run, secure, support and improve the Service. <a href="#7-user-content">Your content</a></li>
   <li>Paid plans are subscriptions that renew for the period shown when you buy, until you cancel in the App Store or Google Play. Cancel at least 24 hours before the period ends to avoid the next charge. <a href="#10-subscriptions-and-purchases">Subscriptions and purchases</a></li>
   <li>Don't misuse the App, for example with bots, by bypassing limits, or with extra accounts to get more free Vani questions. <a href="#5-acceptable-use">Acceptable use</a></li>
-  <li>Our liability is limited. In the United States, disputes go to individual arbitration unless you opt out within 30 days; different rules apply in India, the EEA, the UK and Switzerland. <a href="#16-governing-law-dispute-resolution-arbitration-class-waiver">Disputes</a></li>
+  <li>Our liability is limited. In the United States, disputes go to individual arbitration unless you opt out within 30 days; different rules apply in India, the EEA, the UK, Switzerland and where local consumer law requires. <a href="#16-governing-law-dispute-resolution-arbitration-class-waiver">Disputes</a></li>
 </ul>
 <p>This summary is here to help you. The full Terms below are what apply.</p>
 
@@ -106,10 +106,10 @@ category: "Policies & notices"
 <p><strong>The Service is provided "as is" and "as available" without warranties of any kind, express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose, non-infringement, accuracy, reliability, uninterrupted availability, or suitability for any decision or outcome.</strong> Astrological calculations and interpretations are an ancient symbolic system; we make no claim that they are scientifically validated, complete, correct, or predictively accurate. AI-generated outputs may be inaccurate, incomplete, inconsistent, delayed, or fabricated. Some jurisdictions do not allow the exclusion of certain warranties; in those jurisdictions some of the above disclaimers may not apply to you.</p>
 
 <h2 id="14-limitation-of-liability">14. Limitation of liability</h2>
-<p>To the maximum extent permitted by law, Gregforge and its officers, members, employees, agents, and licensors will not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for any loss of profits, revenue, data, or goodwill, arising out of or in connection with your use of the Service, whether based in contract, tort, negligence, strict liability, or any other theory, even if we have been advised of the possibility of such damages. <strong>Our aggregate liability for any claim arising out of or relating to the Service will not exceed the greater of (a) the amount you paid us in the twelve (12) months preceding the event giving rise to the claim, or (b) USD $50.</strong></p>
+<p>To the maximum extent permitted by law, Gregforge and its officers, members, employees, agents, and licensors will not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for any loss of profits, revenue, data, or goodwill, arising out of or in connection with your use of the Service, whether based in contract, tort, negligence, strict liability, or any other theory, even if we have been advised of the possibility of such damages. <strong>Our aggregate liability for any claim arising out of or relating to the Service will not exceed the greater of (a) the amount you paid us in the twelve (12) months preceding the event giving rise to the claim, or (b) USD $50.</strong> Nothing in these Terms excludes or limits liability for death or personal injury caused by negligence, for fraud, for gross negligence or wilful misconduct, or any other liability that the law doesn't allow us to exclude or limit. If you're a consumer in the EEA, the United Kingdom or Switzerland, you also keep your statutory rights when digital content or a digital service isn't as described or doesn't work, and the limits in Sections 13 and 14 apply only as far as your local law allows.</p>
 
 <h2 id="15-indemnification">15. Indemnification</h2>
-<p>You agree to indemnify, defend, and hold harmless Gregforge and its personnel from any claims, damages, losses, liabilities, and expenses (including reasonable attorneys' fees) arising out of or related to (a) your use of the Service, (b) your User Content, (c) your violation of these Terms, or (d) your violation of any law or third-party right.</p>
+<p>To the extent the law allows, you agree to indemnify, defend, and hold harmless Gregforge and its personnel from any claims, damages, losses, liabilities, and expenses (including reasonable attorneys' fees) arising out of or related to (a) your use of the Service, (b) your User Content, (c) your violation of these Terms, or (d) your violation of any law or third-party right.</p>
 
 <h2 id="16-governing-law-dispute-resolution-arbitration-class-waiver">16. Governing law and disputes</h2>
 <p>These Terms are governed by the laws of the State of California, United States, without regard to its conflict-of-laws principles, except that, where you reside in a jurisdiction that, as a matter of mandatory consumer-protection law, requires application of local law or the local language version of consumer terms, those mandatory rules continue to apply to you.</p>
@@ -126,7 +126,7 @@ category: "Policies & notices"
 <p>If you reside in the European Economic Area, the United Kingdom, or Switzerland, the mandatory arbitration clause and class-action waiver in §16.1 do not apply to you. You may bring proceedings in the courts of your country of habitual residence, and you retain any mandatory protections of local consumer-protection law that cannot be derogated from by agreement. The European Commission provides current information about <a href="https://consumer-redress.ec.europa.eu/dispute-resolution-bodies">consumer dispute-resolution bodies</a>. You can also contact us directly at <a href="mailto:support@gregforgelabs.com">support@gregforgelabs.com</a>.</p>
 
 <h3>16.4 Users elsewhere</h3>
-<p>If you reside outside the United States, India, the EEA, the United Kingdom, and Switzerland, Disputes will be resolved by binding individual arbitration as described in §16.1, except where mandatory local law requires otherwise.</p>
+<p>If you reside outside the United States, India, the EEA, the United Kingdom and Switzerland, you may bring a Dispute in the courts of your country of residence where your local consumer law gives you that right. Otherwise, Disputes will be resolved by individual arbitration as described in §16.1. Nothing in these Terms takes away mandatory consumer protections of the country where you live.</p>
 
 <h2 id="17-miscellaneous">17. General</h2>
 <ul>

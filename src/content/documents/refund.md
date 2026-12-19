@@ -1,7 +1,7 @@
 ---
 title: "Refund & Subscription Terms"
-description: "AstroDyuti subscription, cancellation, refund, Vani credit, and app-store billing terms for Pro and Max plans."
-updated: "2026-12-13"
+description: "AstroDyuti subscription, cancellation, refund, Vani credit, and app-store billing terms for the Basic, Pro and Max plans."
+updated: "2026-12-19"
 category: "Policies & notices"
 ---
 
@@ -35,7 +35,7 @@ category: "Policies & notices"
 <ul>
   <li><strong>Google Play.</strong> Within 48 hours of purchase, you may be able to request a refund from Google Play, depending on the purchase and your circumstances. Approval is not automatic. After 48 hours, contact us for help; eligibility is still subject to Google Play's policies and applicable law. See <a href="https://support.google.com/googleplay/answer/2479637">Google Play refund policy</a>.</li>
   <li><strong>Apple.</strong> Refund requests are processed by Apple under its Media Services Terms, typically at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
-  <li><strong>EU/UK consumers.</strong> Statutory rights, including any right of withdrawal under applicable consumer-protection law, are not limited by this document.</li>
+  <li><strong>EEA, UK and other consumers.</strong> In the EEA and the UK you may have a right to withdraw from a purchase within 14 days. For digital content or services that start at once, that right can end when you agree at checkout to immediate delivery. Apple and Google apply these rules in their own checkout and refund processes, so ask the store first, then contact us if you need help. Other countries' consumer laws (for example Brazil's Consumer Defence Code) may give you similar rights. Nothing in this document limits your statutory rights, including your rights if a purchase doesn't work as described.</li>
 </ul>
 <p>For purchases made directly from us outside the stores, we consider refunds case by case; contact <a href="mailto:support@gregforgelabs.com">support@gregforgelabs.com</a>. Except where law or platform policy requires, refunds aren't available for billing periods already used.</p>
 
@@ -56,7 +56,7 @@ category: "Policies & notices"
 <p>Besides subscriptions, Pro and Max subscribers can buy optional one-time <strong>Vani credit</strong> packs (<strong>consumable</strong> in-app purchases). One credit equals one Vani question and is used only when your plan's daily or monthly Vani questions run out. Credits aren't a subscription and don't renew automatically. A credit balance is separate from your plan: an unused balance stays when you upgrade or change plans, up to the maximum balance shown in the App. Because credits are consumable products delivered to your account as soon as you buy them, they're generally non-refundable once delivered, except where the platform or applicable law requires. Unused credits have no cash value and can't be transferred.</p>
 
 <h2 id="6-taxes">6. Taxes</h2>
-<p>Prices shown in the App may include or exclude taxes, depending on your country and the platform's rules. The platform (Google Play or Apple) collects and pays any VAT, GST, sales tax or other taxes under its rules.</p>
+<p>Prices are set in the App Store and Google Play, vary by country, and are shown in your local currency where the store supports it. Prices shown in the App may include or exclude taxes, depending on your country and the platform's rules. The platform (Google Play or Apple) collects and pays any VAT, GST, sales tax or other taxes under its rules.</p>
 
 <h2 id="6a-india-specific-notes">6a. Notes for India</h2>
 <ul>

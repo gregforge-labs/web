@@ -1,7 +1,7 @@
 ---
 title: "End-User License Agreement"
 description: "End-User License Agreement for the AstroDyuti Vedic astrology mobile application by Gregforge Labs LLC."
-updated: "2026-08-05"
+updated: "2026-12-19"
 category: "Policies & notices"
 ---
 
@@ -37,7 +37,7 @@ category: "Policies & notices"
 <p>The App includes the <strong>Swiss Ephemeris</strong> ("<strong>SWISS EPHEMERIS Inside</strong>") under a paid commercial Swiss Ephemeris Professional Edition license held by Gregforge Labs LLC. Copyright and proprietary notices contained in the Swiss Ephemeris source and data files are preserved by the App and may not be removed, modified, or obscured. No license to redistribute the Swiss Ephemeris library, in source or compiled form, is granted to you under this EULA; your license is limited to use of the App as a whole on devices you own or control. Reverse engineering the Swiss Ephemeris library or its data files, or extracting it for use outside the App, is prohibited.</p>
 
 <h2 id="6-warranty-disclaimer-limitation-of-liability">6. Warranty Disclaimer; Limitation of Liability</h2>
-<p>The App is provided "as is" and "as available", with all faults, and without warranty of any kind. Limitations on warranties and liability described in the <a href="/terms.html">Terms of Service</a> apply to this EULA with the same force and are incorporated here by reference.</p>
+<p>The App is provided "as is" and "as available", with all faults, and without warranty of any kind, to the extent the law allows; if you're a consumer, this doesn't affect your statutory rights. Limitations on warranties and liability described in the <a href="/terms.html">Terms of Service</a> apply to this EULA with the same force and are incorporated here by reference.</p>
 
 <h2 id="7-export-compliance">7. Export Compliance</h2>
 <p>You agree that you will not export or re-export the App in violation of any applicable United States export-control laws, including the U.S. Export Administration Regulations, or the laws of any country in which the App is accessed. You represent that you are not located in, and are not a citizen or resident of, a country subject to a U.S. government embargo, and that you are not listed on any U.S. government list of prohibited or restricted parties.</p>
@@ -49,7 +49,7 @@ category: "Policies & notices"
 <p>This EULA is effective until terminated. It will terminate automatically if you fail to comply with any of its terms. Upon termination, you must cease using the App and delete all copies from your devices. Sections 3, 6, 7, 9, and 10 survive termination.</p>
 
 <h2 id="10-governing-law-dispute-resolution">10. Governing Law; Dispute Resolution</h2>
-<p>This EULA is governed by the laws of the State of California, United States, without regard to conflict-of-laws principles. The dispute-resolution, arbitration, and class-action-waiver provisions of the <a href="/terms.html">Terms of Service</a> apply to any dispute arising out of or relating to this EULA.</p>
+<p>This EULA is governed by the same law, and disputes about it are handled the same way, as set out in Section 16 of the <a href="/terms.html">Terms of Service</a>, including the different rules there for users in India, the EEA, the United Kingdom, Switzerland and elsewhere.</p>
 
 <h2 id="11-platform-specific-terms">11. Platform-Specific Terms</h2>
 
